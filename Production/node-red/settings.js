@@ -79,13 +79,13 @@ module.exports = {
         "users": [
             {
                 "username": "dev",
-                "password": "$2y$08$X3Pejq6/aBHe/cI35MOPw.OU7MiD1YqqmQUPvtSyklqJdy1JtARHe",
+                "password": "$2b$12$g9A6H1AwaDstDPNbT2LfIOR4x2vFNsDXhkPtxsuRrprOZp4093Vam",
                 "permissions": "*"
             },
             {
                 "username": "admin",
-                "password": "$2y$08$LH0ivLtPmDMF.8FIq37fxuER3dlPDM19VyQYwrIwjA8dgjhkyqynS",
-                "permissions": "dashboard"
+                "password": "$2b$12$g9A6H1AwaDstDPNbT2LfIOR4x2vFNsDXhkPtxsuRrprOZp4093Vam",
+                "permissions": "*"
             },
         ]
     },
@@ -130,7 +130,7 @@ module.exports = {
      * The `pass` field is a bcrypt hash of the password.
      * See https://nodered.org/docs/security.html#generating-the-password-hash
      */
-    httpNodeAuth: { user: "admin", pass: "$2y$08$LH0ivLtPmDMF.8FIq37fxuER3dlPDM19VyQYwrIwjA8dgjhkyqynS" },
+    httpNodeAuth: { user: "admin", pass: "$2b$12$qB07GFVnAfwWx0uIyfwKW.shVqD8s1iIiiIFN2b6gTvKhq729.Pia" },
     //httpStaticAuth: {user:"user",pass:"$2a$08$zZWtXTja0fB1pzD4sHCMyOCMYz2Z6dNbM6tl8sJogENOMcxWV9DN."},
 
 /*******************************************************************************
